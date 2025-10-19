@@ -1,0 +1,2 @@
+# ReadyPerfectly.ClassLib
+ReadyPerfectly ClassLib
